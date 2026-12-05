@@ -11,3 +11,12 @@ Plugins/*/Intermediate/
 *.suo
 *.VC.db
 .mcp.json
+
+# 외부 캐릭터 팩 (저장소 제외, Fab에서 따로 받아 같은 경로에 둔다. README 참고)
+Content/ParagonGreystone/
+Content/ParagonGideon/
+Content/ParagonSparrow/
+Content/Medieval_Assassin_Girl/
+Content/Werewolf/
+Content/Lizardman_Berserker/
+Content/Wood_Monster/

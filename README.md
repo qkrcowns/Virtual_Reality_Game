@@ -263,3 +263,39 @@
 7. 특수 능력 사용 (R)
 8. 전환 무적 회피 : 적의 공격 타이밍에 맞춰 폼을 전환하면 공격을 피할 수 있음
 9. 폼 사망 시 자동 전환
+
+---
+
+## 10. 사용 에셋과 출처
+
+### 10.1 외부 에셋 목록
+
+| 에셋 | 용도 | 제작자 | 라이선스 | 경로 |
+|---|---|---|---|---|
+| Paragon: Greystone | 전사 폼 | Epic Games | (확인 필요) | `Content/ParagonGreystone` |
+| Paragon: Gideon | 마법사 폼 | Epic Games | (확인 필요) | `Content/ParagonGideon` |
+| Paragon: Sparrow | 궁수 폼 | Epic Games | (확인 필요) | `Content/ParagonSparrow` |
+| Free Medieval Assassin Girl | 도적 폼 | **Dimentrius3dArtist** | **CC-BY** (출처 표기 필수) | `Content/Medieval_Assassin_Girl` |
+| Werewolf | 스테이지 1 보스 | Andrew Ermakov | (확인 필요) | `Content/Werewolf` |
+| Lizardman Berserker | 스테이지 2 보스 | Novozhilov 3D | (확인 필요) | `Content/Lizardman_Berserker` |
+| Wood Monster | 튜토리얼 보스 | Polyphoria | (확인 필요) | `Content/Wood_Monster` |
+| UE5 Third Person 템플릿, Combat Variant | 용병 폼, 전투 로직 | Epic Games | Unreal Engine EULA | `Content/Characters`, `Content/Variant_Combat` |
+
+> "Free Medieval Assassin Girl" by Dimentrius3dArtist, licensed under CC-BY.
+
+### 10.2 팩 받는 방법
+
+위 캐릭터 팩 7개는 용량 때문에 저장소에서 제외했다(`.gitignore`).
+저장소를 받은 뒤 Fab에서 각 팩을 받아 위 표의 경로에 그대로 넣고, 아래 10.3의 수정을 똑같이 적용해야 한다.
+`Content/SkinMan`의 에셋(폼 데이터, 메시, 애님 BP 등)이 이 경로를 참조한다.
+
+### 10.3 팩에 직접 수정한 내용
+
+| 팩 | 에셋 | 수정 내용 | 이유 |
+|---|---|---|---|
+| Medieval Assassin Girl | `Meshes/base_mesh/SK_Mannequin` | Compatible Skeletons에 템플릿 `/Game/Characters/Mannequins/Meshes/SK_Mannequin` 추가 | 템플릿 애님 BP와 몽타주를 리타깃 없이 사용 |
+| Paragon Greystone | `Characters/Heroes/Greystone/GreystonePlayerCharacter` | `InputAction ResetVR` 이벤트와 `Reset Orientation and Position` 노드 삭제 | XRBase 플러그인을 쓰지 않아 생기는 컴파일 오류 제거 |
+| Paragon Gideon | `Characters/Heroes/Gideon/GideonPlayerCharacter` | 위와 같음 | 위와 같음 |
+| Paragon Sparrow | `Characters/Heroes/Sparrow/SparrowPlayerCharacter` | 위와 같음 | 위와 같음 |
+
+팩 원본 애님 BP는 수정하지 않는다. 필요한 변경은 `Content/SkinMan`에 복제본을 만들어 적용한다(예: `ABP_SkinMan_Greystone`).

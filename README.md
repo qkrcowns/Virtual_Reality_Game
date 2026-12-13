@@ -338,14 +338,16 @@
 | Lizardman Berserker | 보스 후보 (1마리 선정 예정) | Novozhilov 3D | (확인 필요) | `Content/Lizardman_Berserker` |
 | Wood Monster | 보스 후보 (1마리 선정 예정) | Polyphoria | (확인 필요) | `Content/Wood_Monster` |
 | UE5 Third Person 템플릿, Combat Variant | 용병 폼, 전투 로직 | Epic Games | Unreal Engine EULA | `Content/Characters`, `Content/Variant_Combat` |
+| Modular Dungeon Collection | 스테이지 맵 (데모 맵 복제 + 보스방 추가) | HowardCoates | Fab, Standard 라이선스 | `Content/Dungeon_Modular_V1` (하위 `StarterContent` 폴더 포함) |
 
 > "Free Medieval Assassin Girl" by Dimentrius3dArtist, licensed under CC-BY.
 
 ### 10.2 팩 받는 방법
 
-위 캐릭터 팩 8개는 용량 때문에 저장소에서 제외했다(`.gitignore`).
+위 캐릭터 팩 8개와 맵 팩(Modular Dungeon Collection)은 용량 때문에 저장소에서 제외했다(`.gitignore`).
 저장소를 받은 뒤 Fab에서 각 팩을 받아 위 표의 경로에 그대로 넣고, 아래 10.3의 수정을 똑같이 적용해야 한다.
 `Content/SkinMan`의 에셋(폼 데이터, 메시, 애님 BP 등)이 이 경로를 참조한다.
+스테이지 맵 `Content/SkinMan/Maps/Lvl_Dungeon`은 맵 팩의 데모 맵 `DUN_DungeonExample_MAP`을 복제해 고친 것이라, 맵 팩(하위 `StarterContent` 포함)이 없으면 메시·머티리얼이 비어 보인다. 맵 팩 원본은 수정하지 않는다.
 
 ### 10.3 팩에 직접 수정한 내용
 

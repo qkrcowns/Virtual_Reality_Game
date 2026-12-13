@@ -142,11 +142,10 @@
 
 - 캐릭터는 항상 카메라 방향을 바라본 채 이동한다. 옆·뒤로 이동하면 그 방향으로 달리는 동작(옆걸음·뒷걸음)이 나온다.
 - 적도 플레이어를 바라본 채 움직이므로 같은 애니메이션 규칙을 따른다.
-- 적용 현황
-  - 용병·도적: 템플릿 애님 BP가 이미 방향별 동작을 지원한다.
-  - 궁수·전사: 출발·달리기·정지 모두 방향별 동작을 적용했다. 멈출 때도 마지막 이동 방향의 정지 동작이 나온다.
-  - 마법사: 아직 앞으로 달리는 동작만 나온다(작업 예정).
-- Paragon 팩 애님 BP에는 이동 방향 값이 없다. 그래서 `Content/SkinMan`의 애님 BP 복제본에 방향 계산을 추가하고, 방향×속도 블렌드스페이스를 쓴다(궁수: 달리기 `BS_SkinMan_Sparrow_Jog`, 출발·정지 `BS_SkinMan_Sparrow_JogStart`·`JogStop` / 전사: 달리기는 팩의 `Greystone_Locomotion_BS`를 참조만, 출발·정지 `BS_SkinMan_Greystone_JogStart`·`JogStop`). 팩 원본은 수정하지 않는다.
+- 적용 현황: 용병·도적·궁수·전사·마법사 모두 방향 이동을 지원한다.
+  - 용병·도적: 템플릿 애님 BP가 방향별 동작을 지원한다.
+  - 궁수·전사·마법사: 출발·달리기·정지 모두 방향별 동작이 나온다. 멈출 때도 마지막 이동 방향의 정지 동작이 나온다.
+- Paragon 팩 애님 BP에는 이동 방향 값이 없다. 그래서 `Content/SkinMan`의 애님 BP 복제본에 방향 계산을 추가하고, 방향×속도 블렌드스페이스를 쓴다(궁수: 달리기 `BS_SkinMan_Sparrow_Jog`, 출발·정지 `BS_SkinMan_Sparrow_JogStart`·`JogStop` / 전사: 달리기는 팩의 `Greystone_Locomotion_BS`를 참조만, 출발·정지 `BS_SkinMan_Greystone_JogStart`·`JogStop` / 마법사: 달리기는 팩의 `Run_Direction`을 참조만, 출발·정지 `BS_SkinMan_Gideon_JogStart`·`JogStop`). 팩 원본은 수정하지 않는다.
 
 ### 6.2 전투
 

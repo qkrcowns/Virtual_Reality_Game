@@ -332,6 +332,7 @@
 | Paragon: Greystone | 전사 폼 | Epic Games | (확인 필요) | `Content/ParagonGreystone` |
 | Paragon: Gideon | 마법사 폼 | Epic Games | (확인 필요) | `Content/ParagonGideon` |
 | Paragon: Sparrow | 궁수 폼 | Epic Games | (확인 필요) | `Content/ParagonSparrow` |
+| Paragon: Rampage | 보스 | Epic Games | Fab 무료, Standard 라이선스 | `Content/ParagonRampage` |
 | Free Medieval Assassin Girl | 도적 폼 | **Dimentrius3dArtist** | **CC-BY** (출처 표기 필수) | `Content/Medieval_Assassin_Girl` |
 | Werewolf | 보스 후보 (1마리 선정 예정) | Andrew Ermakov | (확인 필요) | `Content/Werewolf` |
 | Lizardman Berserker | 보스 후보 (1마리 선정 예정) | Novozhilov 3D | (확인 필요) | `Content/Lizardman_Berserker` |
@@ -342,7 +343,7 @@
 
 ### 10.2 팩 받는 방법
 
-위 캐릭터 팩 7개는 용량 때문에 저장소에서 제외했다(`.gitignore`).
+위 캐릭터 팩 8개는 용량 때문에 저장소에서 제외했다(`.gitignore`).
 저장소를 받은 뒤 Fab에서 각 팩을 받아 위 표의 경로에 그대로 넣고, 아래 10.3의 수정을 똑같이 적용해야 한다.
 `Content/SkinMan`의 에셋(폼 데이터, 메시, 애님 BP 등)이 이 경로를 참조한다.
 
@@ -354,5 +355,6 @@
 | Paragon Greystone | `Characters/Heroes/Greystone/GreystonePlayerCharacter` | `InputAction ResetVR` 이벤트와 `Reset Orientation and Position` 노드 삭제 | XRBase 플러그인을 쓰지 않아 생기는 컴파일 오류 제거 |
 | Paragon Gideon | `Characters/Heroes/Gideon/GideonPlayerCharacter` | 위와 같음 | 위와 같음 |
 | Paragon Sparrow | `Characters/Heroes/Sparrow/SparrowPlayerCharacter` | 위와 같음 | 위와 같음 |
+| Wood Monster | `DemoContent/Mannequins/Meshes/SK_Mannequin_UE5` | Compatible Skeletons에 템플릿 `/Game/Characters/Mannequins/Meshes/SK_Mannequin` 추가 | 보스 후보 시험 때 템플릿 애님 BP 사용(보스는 Rampage로 교체됨) |
 
 팩 원본 애님 BP는 수정하지 않는다. 필요한 변경은 `Content/SkinMan`에 복제본을 만들어 적용한다(예: `ABP_SkinMan_Greystone`).

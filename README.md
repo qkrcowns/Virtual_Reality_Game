@@ -5,7 +5,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 게임 제목 | 미정 |
+| 게임 제목 | SkinMan|
 | 장르 | 3D Action / Souls-like |
 | 개발 엔진 | Unreal Engine 5.8 |
 | 플랫폼 | PC |

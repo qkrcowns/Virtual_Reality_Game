@@ -328,7 +328,7 @@
 ### 10.1 외부 에셋 목록
 
 | 에셋 | 용도 | 제작자 |
-|---|---|---|---|---|
+|---|---|---|
 | Paragon: Greystone | 전사 폼 | Epic Games |
 | Paragon: Gideon | 마법사 폼 | Epic Games |
 | Paragon: Sparrow | 궁수 폼 | Epic Games |
